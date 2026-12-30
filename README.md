@@ -37,16 +37,9 @@ All source versions, setup guides, and documentation live on the **`JARVIS` bran
 
 ## 2. System Architecture
 
-```mermaid
-flowchart TD
-    USER["User (Voice / Keyboard)"] --> INPUT["Input Layer (Wake / STT / Text)"]
-    INPUT --> BRAIN["Brain-First Router (Intent & Memory)"]
-    BRAIN --> LLM["Ollama Local LLM Runtime"]
-    BRAIN --> TOOLS["System Automation & Web Lookup"]
-    LLM --> SYNTH["Response Composer"]
-    TOOLS --> SYNTH
-    SYNTH --> OUT["TTS Audio + Rich Terminal Output"]
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="J.A.R.V.I.S v12.0 System Architecture" width="100%" />
+</p>
 
 ---
 
