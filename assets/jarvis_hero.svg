@@ -41,7 +41,7 @@
   <text x="94" y="66" class="c" font-size="11.5" fill="#a5f3fc" letter-spacing="0.8">LOCAL AI • OLLAMA • v12.0</text>
 
   <text x="62" y="138" class="t" font-size="56" font-weight="800" fill="url(#tG)" letter-spacing="2">PROJECT_JARVIS_</text>
-  <text x="62" y="180" class="t" font-size="20" fill="#e0f2fe" font-weight="500">Your private, offline-first AI terminal &amp; voice assistant</text>
+  <text x="62" y="180" class="t" font-size="20" fill="#e0f2fe" font-weight="500">Your Linux AI terminal &amp; voice assistant powered by local Ollama models</text>
   <text x="62" y="212" class="t" font-size="14.5" fill="#94a3b8">Brain-first routing • Live RSS/News/Web • Safe shell execution • Persistent memory • Dark voice UI</text>
 
   <g transform="translate(62, 250)">

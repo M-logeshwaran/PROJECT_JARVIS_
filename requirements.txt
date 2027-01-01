@@ -1,0 +1,10 @@
+ollama
+rich
+SpeechRecognition
+edge-tts
+pyaudio
+ddgs
+feedparser
+requests
+# Optional (only needed for legacy jarvis_ver_1.py / jarvis_ver_2.py):
+# pyttsx3

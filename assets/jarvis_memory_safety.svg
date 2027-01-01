@@ -22,7 +22,7 @@
   </g>
 
   <!-- Row 2: 7 JSON memory files -->
-  <text x="28" y="132" class="c" font-size="11" fill="#67e8f9">7 PERSISTENT JSON MEMORY FILES (auto-created in working folder):</text>
+  <text x="28" y="132" class="c" font-size="11" fill="#67e8f9">7 PERSISTENT JSON MEMORY FILES (saved in your home folder):</text>
   <g transform="translate(28, 144)" font-family="Cascadia Code, Consolas, monospace" font-size="10.5">
     <rect width="144" height="40" rx="8" fill="#0d1e2e" stroke="#22d3ee"/><text x="72" y="24" text-anchor="middle" fill="#a5f3fc">.jarvis_memory</text>
     <g transform="translate(154,0)"><rect width="144" height="40" rx="8" fill="#0d1e2e" stroke="#22d3ee"/><text x="72" y="24" text-anchor="middle" fill="#a5f3fc">.jarvis_session</text></g>

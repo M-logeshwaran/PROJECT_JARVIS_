@@ -8,7 +8,11 @@
 
 > **Navigation:** [← Repository Root](../../../README.md) • [← Install Guide](../../README.md) • [← Versions](../README.md)
 
-The flagship **5,060-line** release of **J.A.R.V.I.S.** — combining local Ollama intelligence, neural voice I/O with a live dark waveform window, multi-source live search, safe terminal execution, and persistent cross-session memory.
+The flagship **5,060-line** Linux release of **J.A.R.V.I.S.** (tested on Ubuntu; requires `readline`).
+
+> **Privacy:** The AI models run locally with Ollama. Voice input (`recognize_google`), voice output (`edge-tts`), and web search use online services.
+
+> **Safety:** Read every command before pressing `y`, especially with `sudo`.
 
 ---
 
@@ -39,7 +43,7 @@ The flagship **5,060-line** release of **J.A.R.V.I.S.** — combining local Olla
 
 ---
 
-## 💾 7 Persistent JSON Memory Files
+## 💾 7 Persistent JSON Memory Files (Saved in Home Folder)
 
 <img src="../../../assets/jarvis_memory_safety.svg" alt="JARVIS Safe Execution and Memory Files" width="100%" />
 

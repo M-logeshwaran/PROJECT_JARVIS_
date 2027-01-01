@@ -4,7 +4,7 @@
 
 # 🤖 PROJECT_JARVIS_
 
-**A private, local-first AI terminal & voice assistant powered by Ollama (`llama3.1` & `qwen2.5-coder:7b`), neural TTS (`edge-tts`), live web/RSS search, and safe shell execution.**
+**A **Linux** AI terminal & voice assistant powered by local Ollama models (`llama3.1` & `qwen2.5-coder:7b`), voice I/O (`SpeechRecognition` + `edge-tts`), live web/RSS search, and approval-gated shell execution.**
 
 [![Ollama](https://img.shields.io/badge/LLM-Ollama%20Local-22d3ee?style=for-the-badge)](./JARVIS_INSTALL_GUIDE/README.md)
 [![Version](https://img.shields.io/badge/Latest-J.A.R.V.I.S%20v12.0-fbbf24?style=for-the-badge)](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md)
@@ -14,6 +14,14 @@
 [Quick Start](#-quick-start) • [Features](#-what-jarvis-can-do) • [Architecture](#-architecture--evolution) • [Repository Map](#-repository-map) • [Improve & Extend](#-how-to-use--improve-it-for-yourself)
 
 </div>
+
+---
+
+**Platform:** Designed for **Linux** (tested on Ubuntu — imports `readline`, which standard Python on Windows does not include, and setup uses `apt`).
+
+> **Privacy:** The AI models run locally with Ollama. Voice input, voice output and web search use online services.
+
+> **Safety:** Read every command before pressing `y`, especially with `sudo`.
 
 ---
 
@@ -50,8 +58,10 @@ ollama pull qwen2.5-coder:7b
 <summary><b>2. Install Python & system audio packages</b></summary>
 
 ```bash
-pip install ollama rich SpeechRecognition edge-tts pyaudio ddgs feedparser requests
-sudo apt install mpg123 portaudio19-dev   # Linux/Ubuntu audio playback & mic support
+sudo apt install python3-venv python3-dev mpg123 portaudio19-dev
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 
 # Optional: enable NewsAPI inside /live mode
 export NEWSAPI_KEY=your_key_here
@@ -99,6 +109,8 @@ Type `/help` inside JARVIS to browse all 27 slash commands!
 ```text
 PROJECT_JARVIS_/
 ├── README.md                                          ← You are here
+├── LICENSE                                            ← MIT License
+├── requirements.txt                                   ← Python dependencies
 ├── assets/                                            ← 4 fresh animated SVGs ([README](./assets/README.md))
 ├── JARVIS_INSTALL_GUIDE/                              ← Ollama + Python + Audio setup ([README](./JARVIS_INSTALL_GUIDE/README.md))
 │   └── PYTHON_TUNED_CODES/                            ← All 5 iterative builds ([README](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/README.md))
@@ -114,6 +126,9 @@ PROJECT_JARVIS_/
 ## 🔧 How to Use & Improve It for Yourself
 
 - **Run on modest hardware:** Swap `llama3.1` / `qwen2.5-coder:7b` for smaller Ollama tags (e.g., `llama3.2:3b` or `qwen2.5-coder:3b`) using `/model` right inside JARVIS.
-- **Keep memory clean:** Add `.jarvis_*.json` to your `.gitignore` so personal command history and system info never get accidentally committed.
 - **Modularize `jarvis_final.py`:** Splitting the 5,060-line script into `voice.py`, `memory.py`, `web.py`, `executor.py`, and `ui_wave.py` makes adding new tools or unit tests effortless.
 - **Add offline STT:** Swap `SpeechRecognition`'s online recognizer for `faster-whisper` or `vosk` for 100% air-gapped voice control.
+
+---
+
+Released under the [MIT License](./LICENSE).
