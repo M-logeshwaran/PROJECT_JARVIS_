@@ -1,113 +1,119 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="PROJECT_JARVIS_ Animated Banner" width="100%" />
-</p>
+<div align="center">
 
-# J.A.R.V.I.S (`PROJECT_JARVIS_`)
-## Fully Local, Voice-Enabled, Web-Aware Personal AI Assistant
+<img src="./assets/jarvis_hero.svg" alt="PROJECT_JARVIS_ Animated Banner" width="100%" />
 
-[![AI Engine](https://img.shields.io/badge/Engine-Ollama_(Local_LLM)-22D3EE.svg?style=flat-square)](https://ollama.com/)
-[![Language](https://img.shields.io/badge/Python-3.10+-3776AB.svg?style=flat-square&logo=python)](https://python.org)
-[![Edition](https://img.shields.io/badge/Latest_Version-v12.0_(5060_LOC)-3B82F6.svg?style=flat-square)](https://github.com/M-logeshwaran/PROJECT_JARVIS_/tree/JARVIS/JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25_Local_%C2%B7_No_Cloud-10B981.svg?style=flat-square)](#1-executive-summary)
+# 🤖 PROJECT_JARVIS_
 
----
+**A private, local-first AI terminal & voice assistant powered by Ollama (`llama3.1` & `qwen2.5-coder:7b`), neural TTS (`edge-tts`), live web/RSS search, and safe shell execution.**
 
-## Table of Contents
-1. [Executive Summary](#1-executive-summary)
-2. [System Architecture](#2-system-architecture)
-3. [Version Evolution (`v1` → `v12.0`)](#3-version-evolution-v1--v120)
-4. [Branch & Repository Structure](#4-branch--repository-structure)
-5. [Core File Inventory (`JARVIS` Branch)](#5-core-file-inventory-jarvis-branch)
-6. [Quick Start Guide](#6-quick-start-guide)
-7. [Status & License](#7-status--license)
+[![Ollama](https://img.shields.io/badge/LLM-Ollama%20Local-22d3ee?style=for-the-badge)](./JARVIS_INSTALL_GUIDE/README.md)
+[![Version](https://img.shields.io/badge/Latest-J.A.R.V.I.S%20v12.0-fbbf24?style=for-the-badge)](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md)
+[![Commands](https://img.shields.io/badge/Slash%20Commands-27-38bdf8?style=for-the-badge)](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md)
+[![Privacy](https://img.shields.io/badge/Cloud%20Required-No%20(Optional%20Live%20Search)-4ade80?style=for-the-badge)](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md)
+
+[Quick Start](#-quick-start) • [Features](#-what-jarvis-can-do) • [Architecture](#-architecture--evolution) • [Repository Map](#-repository-map) • [Improve & Extend](#-how-to-use--improve-it-for-yourself)
+
+</div>
 
 ---
 
-## 1. Executive Summary
+## What is this?
+**J.A.R.V.I.S.** (*Just A Rather Very Intelligent System*) is a personal Python AI assistant that runs **on your own computer** using **Ollama** instead of paid cloud chat APIs. You can talk to it by **typing or speaking**, let it read/write files or run terminal commands **with your approval**, search live web & news feeds, play songs/videos, and remember past facts and fixes between sessions.
 
-**J.A.R.V.I.S** (*Just A Rather Very Intelligent System*) is a personal AI assistant inspired by Iron Man's J.A.R.V.I.S., engineered to run **100% locally via Ollama** with zero cloud subscriptions or external API lock-in.
-
-All source versions, setup guides, and documentation live on the **`JARVIS` branch**, while this `main` branch serves as the master architectural overview.
-
-<p align="center">
-  <img src="./assets/architecture.svg" alt="J.A.R.V.I.S Animated Cognitive Pipeline" width="100%" />
-</p>
-
----
-
-## 2. System Architecture
-
-<p align="center">
-  <img src="./assets/system_architecture.svg" alt="J.A.R.V.I.S v12.0 System Architecture" width="100%" />
-</p>
+## Which file should I run?
+- I want the **full latest assistant (`v12.0`)** → [open `FINAL_VER/` (`jarvis_final.py`)](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md)
+- I want to **set up Ollama, Python & voice audio** first → [open `JARVIS_INSTALL_GUIDE/`](./JARVIS_INSTALL_GUIDE/README.md)
+- I want to **compare earlier lightweight builds (`ver_1`–`ver_5`)** → [open `PYTHON_TUNED_CODES/`](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/README.md)
+- I want the **full PDF reference manual** → [open `MY_JARVIS_DOCUMENTATION/`](./MY_JARVIS_DOCUMENTATION/README.md)
 
 ---
 
-## 3. Version Evolution (`v1` → `v12.0`)
+## ⚡ Quick Start
 
-| Version | File | Lines | Milestone |
-| :--- | :--- | :---: | :--- |
-| **v1** | `jarvis_ver_1.py` | 640 | Initial local Ollama persona wrapper & chat loop |
-| **v2** | `jarvis_ver_2.py` | 654 | Refined prompt tuning and interaction handling |
-| **v3** | `jarvis_ver_3.py` | 935 | Expanded assistant capabilities and modular helpers |
-| **v4** | `jarvis_ver_4.py` | 1,106 | Enhanced reasoning, memory, and workflow integration |
-| **v5** | `jarvis_ver_5.py` | 1,145 | Stabilized v5 personal AI architecture |
-| **v12.0** | `FINAL_VER/jarvis_final.py` | **5,060** | **Brain-First Intelligence Edition** — flagship release |
-
----
-
-## 4. Branch & Repository Structure
-
-```text
-PROJECT_JARVIS_/
-├── [branch: main]
-│   ├── README.md                                        # Master overview (this file)
-│   └── assets/
-│       ├── banner.svg                                   # Animated J.A.R.V.I.S hero banner
-│       └── architecture.svg                             # Animated cognitive pipeline
-│
-└── [branch: JARVIS]
-    ├── JARVIS_INSTALL_GUIDE/
-    │   ├── README.md                                    # Full 1,053-line install & setup guide
-    │   └── PYTHON_TUNED_CODES/
-    │       ├── README.md                                # Version archive overview
-    │       ├── jarvis_ver_1.py .. jarvis_ver_5.py       # Iterative evolution snapshots
-    │       └── FINAL_VER/
-    │           ├── README.md                            # Flagship v12.0 docs (626 lines)
-    │           └── jarvis_final.py                      # v12.0 engine (5,060 lines)
-    └── MY_JARVIS_DOCUMENTATION/
-        ├── README.md
-        └── JARVIS_DOCUMENTATION.md.pdf                  # Full project PDF documentation
-```
-
----
-
-## 5. Core File Inventory (`JARVIS` Branch)
-
-| Path | Lines / Type | Description |
-| :--- | :---: | :--- |
-| `JARVIS_INSTALL_GUIDE/README.md` | 1,053 lines | End-to-end installation, Ollama model setup, voice & dependency configuration |
-| `JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md` | 626 lines | Deep-dive documentation for J.A.R.V.I.S v12.0 |
-| `JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/jarvis_final.py` | 5,060 lines | Primary flagship Python implementation |
-| `MY_JARVIS_DOCUMENTATION/JARVIS_DOCUMENTATION.md.pdf` | PDF | Exported project reference documentation |
-
----
-
-## 6. Quick Start Guide
-
+### Get the code
 ```bash
 git clone https://github.com/M-logeshwaran/PROJECT_JARVIS_.git
 cd PROJECT_JARVIS_
-git checkout JARVIS
+```
 
-# Follow the full step-by-step setup guide inside:
-# JARVIS_INSTALL_GUIDE/README.md
-# and run the latest edition:
+<details open>
+<summary><b>1. Install Ollama & pull the local AI models</b></summary>
+
+```bash
+# Linux / macOS: https://ollama.com
+ollama pull llama3.1
+ollama pull qwen2.5-coder:7b
+```
+</details>
+
+<details>
+<summary><b>2. Install Python & system audio packages</b></summary>
+
+```bash
+pip install ollama rich SpeechRecognition edge-tts pyaudio ddgs feedparser requests
+sudo apt install mpg123 portaudio19-dev   # Linux/Ubuntu audio playback & mic support
+
+# Optional: enable NewsAPI inside /live mode
+export NEWSAPI_KEY=your_key_here
+```
+</details>
+
+<details>
+<summary><b>3. Launch J.A.R.V.I.S. v12.0</b></summary>
+
+```bash
 python3 JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/jarvis_final.py
+```
+Type `/help` inside JARVIS to browse all 27 slash commands!
+</details>
+
+---
+
+## 🌟 What JARVIS Can Do
+
+| Capability | Details |
+| :--- | :--- |
+| **Dual Local LLMs** | Picks between `llama3.1` (general reasoning) and `qwen2.5-coder:7b` (coding tasks) via Ollama — handles both old and new `ollama-python` APIs. |
+| **Voice In + Neural Voice Out** | Mic STT (`SpeechRecognition` + `pyaudio`), neural TTS (`edge-tts` + `mpg123`), separate `/voicein` & `/voiceout` toggles, and a **dark Tkinter Voice Waveform Window**. |
+| **Brain-First Pipeline** | Routes each message across Knowledge, Local Tools, Live Mode (`RSS` + `DDGS` + optional `NEWSAPI_KEY`), or Web Search — then synthesizes via Ollama. |
+| **Safe Terminal Agent** | Pre-execution `compile()` syntax check, **press `'e'` to edit any command before running**, 5-type error classifier, max 1 retry, and SHA-256 file change tracking. |
+| **Persistent Memory** | Automatically stores facts, sessions, command DB, error fixes, hashes & sysinfo across **7 `.jarvis_*.json` files**. |
+| **Media & Diagrams** | Plays songs (Spotify → YouTube fallback), opens videos/URLs in Firefox, and renders structured ASCII flowcharts & diagrams. |
+
+---
+
+## 🧱 Architecture & Evolution
+
+<img src="./assets/jarvis_pipeline.svg" alt="JARVIS Brain-First Request Pipeline" width="100%" />
+
+### Version Progression (`ver_1` → `v12.0 Final`)
+<img src="./assets/jarvis_evolution.svg" alt="JARVIS Evolution Timeline" width="100%" />
+
+### Safe Execution State Machine & 7 Memory Files
+<img src="./assets/jarvis_memory_safety.svg" alt="JARVIS Safe Execution and Memory" width="100%" />
+
+---
+
+## 📂 Repository Map
+
+```text
+PROJECT_JARVIS_/
+├── README.md                                          ← You are here
+├── assets/                                            ← 4 fresh animated SVGs ([README](./assets/README.md))
+├── JARVIS_INSTALL_GUIDE/                              ← Ollama + Python + Audio setup ([README](./JARVIS_INSTALL_GUIDE/README.md))
+│   └── PYTHON_TUNED_CODES/                            ← All 5 iterative builds ([README](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/README.md))
+│       ├── jarvis_ver_1.py .. jarvis_ver_5.py
+│       └── FINAL_VER/                                 ← Latest v12.0 assistant ([README](./JARVIS_INSTALL_GUIDE/PYTHON_TUNED_CODES/FINAL_VER/README.md))
+│           └── jarvis_final.py                        (5,060 lines)
+└── MY_JARVIS_DOCUMENTATION/                           ← Complete PDF manual ([README](./MY_JARVIS_DOCUMENTATION/README.md))
+    └── JARVIS_DOCUMENTATION.md.pdf                    (~817 KB)
 ```
 
 ---
 
-## 7. Status & License
-> [!NOTE]
-> Created and maintained by **M-logeshwaran** ("Loki"). Runs locally on user hardware via Ollama.
+## 🔧 How to Use & Improve It for Yourself
+
+- **Run on modest hardware:** Swap `llama3.1` / `qwen2.5-coder:7b` for smaller Ollama tags (e.g., `llama3.2:3b` or `qwen2.5-coder:3b`) using `/model` right inside JARVIS.
+- **Keep memory clean:** Add `.jarvis_*.json` to your `.gitignore` so personal command history and system info never get accidentally committed.
+- **Modularize `jarvis_final.py`:** Splitting the 5,060-line script into `voice.py`, `memory.py`, `web.py`, `executor.py`, and `ui_wave.py` makes adding new tools or unit tests effortless.
+- **Add offline STT:** Swap `SpeechRecognition`'s online recognizer for `faster-whisper` or `vosk` for 100% air-gapped voice control.

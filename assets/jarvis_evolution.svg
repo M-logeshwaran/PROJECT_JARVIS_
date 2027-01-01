@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210" width="1120" height="210" role="img" aria-label="JARVIS Version Evolution Timeline v1 to v12">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1120" height="210" rx="16" fill="#07101c" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="34" class="t" font-size="18" font-weight="700" fill="#e0f2fe">JARVIS Evolution: From 640 Lines to 5,060-Line AI Agent</text>
+
+  <line x1="90" y1="112" x2="1030" y2="112" stroke="#0e7490" stroke-width="4"/>
+  <circle cy="112" r="6" fill="#fbbf24"><animate attributeName="cx" values="90;1030" dur="4.5s" repeatCount="indefinite"/></circle>
+
+  <g transform="translate(26, 62)" font-family="Cascadia Code, Consolas, monospace">
+    <rect width="154" height="100" rx="10" fill="#0b1d2c" stroke="#38bdf8"/><text x="12" y="24" font-size="11" fill="#7dd3fc" font-weight="700">ver_1 • 640L</text><text x="12" y="48" font-size="10.5" fill="#fff">Ollama + pyttsx3</text><text x="12" y="66" font-size="10" fill="#94a3b8">stream + shell</text><text x="12" y="82" font-size="10" fill="#94a3b8">file read/write</text>
+    <g transform="translate(178,0)"><rect width="154" height="100" rx="10" fill="#0b1d2c" stroke="#38bdf8"/><text x="12" y="24" font-size="11" fill="#7dd3fc" font-weight="700">ver_2 • 654L</text><text x="12" y="48" font-size="10.5" fill="#fff">Refined Actions</text><text x="12" y="66" font-size="10" fill="#94a3b8">safer confirmations</text><text x="12" y="82" font-size="10" fill="#94a3b8">stream polish</text></g>
+    <g transform="translate(356,0)"><rect width="154" height="100" rx="10" fill="#0c2233" stroke="#22d3ee"/><text x="12" y="24" font-size="11" fill="#67e8f9" font-weight="700">ver_3 • 935L</text><text x="12" y="48" font-size="10.5" fill="#fff">edge-tts + Memory</text><text x="12" y="66" font-size="10" fill="#94a3b8">neural TTS voice</text><text x="12" y="82" font-size="10" fill="#94a3b8">persistent recall</text></g>
+    <g transform="translate(534,0)"><rect width="154" height="100" rx="10" fill="#171b33" stroke="#a78bfa"/><text x="12" y="24" font-size="11" fill="#c4b5fd" font-weight="700">ver_4 • 1106L</text><text x="12" y="48" font-size="10.5" fill="#fff">Live Web Search</text><text x="12" y="66" font-size="10" fill="#94a3b8">should_use_web()</text><text x="12" y="82" font-size="10" fill="#94a3b8">sentence buffering</text></g>
+    <g transform="translate(712,0)"><rect width="154" height="100" rx="10" fill="#102419" stroke="#4ade80"/><text x="12" y="24" font-size="11" fill="#86efac" font-weight="700">ver_5 • 1145L</text><text x="12" y="48" font-size="10.5" fill="#fff">Pipelined Voice</text><text x="12" y="66" font-size="10" fill="#94a3b8">_State + query</text><text x="12" y="82" font-size="10" fill="#94a3b8">enrichment</text></g>
+    <g transform="translate(890,0)"><rect width="176" height="100" rx="10" fill="#231c0a" stroke="#fbbf24" stroke-width="2"/><text x="12" y="24" font-size="11" fill="#fde047" font-weight="700">FINAL • 5060L</text><text x="12" y="48" font-size="11" fill="#fff" font-weight="700">v12.0 Brain-First</text><text x="12" y="66" font-size="10" fill="#fef3c7">Tkinter Waveform</text><text x="12" y="82" font-size="10" fill="#fef3c7">27 cmds • 7 JSONs</text></g>
+  </g>
+</svg>

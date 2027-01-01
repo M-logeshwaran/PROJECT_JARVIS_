@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 280" width="1160" height="280" role="img" aria-label="JARVIS Brain-First Pipeline Diagram">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#67e8f9"/>
+    </marker>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="280" rx="16" fill="#06101c" stroke="#0e7490" stroke-width="1.4"/>
+  <text x="28" y="36" class="t" font-size="19" font-weight="700" fill="#cffafe">J.A.R.V.I.S v12.0 — Brain-First Request Pipeline</text>
+
+  <!-- Links -->
+  <path d="M206,142 L254,142" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#a)"/>
+  <path d="M448,142 L494,90" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M448,142 L494,142" stroke="#fbbf24" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M448,142 L494,196" stroke="#4ade80" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M726,90 L772,142" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M726,142 L772,142" stroke="#fbbf24" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M726,196 L772,142" stroke="#4ade80" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M948,142 L988,142" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#a)"/>
+
+  <!-- Animated pulses -->
+  <circle r="4.5" fill="#67e8f9"><animateMotion dur="1.5s" repeatCount="indefinite" path="M206,142 L254,142"/></circle>
+  <circle r="4" fill="#7dd3fc"><animateMotion dur="1.8s" begin="0.3s" repeatCount="indefinite" path="M448,142 L494,90"/></circle>
+  <circle r="4" fill="#fde68a"><animateMotion dur="1.8s" begin="0.5s" repeatCount="indefinite" path="M448,142 L494,142"/></circle>
+  <circle r="4" fill="#86efac"><animateMotion dur="1.8s" begin="0.7s" repeatCount="indefinite" path="M448,142 L494,196"/></circle>
+
+  <!-- Node 1: Input -->
+  <rect x="28" y="96" width="178" height="92" rx="12" fill="#0b2233" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="44" y="122" class="c" font-size="10" fill="#67e8f9">INPUT</text>
+  <text x="44" y="146" class="t" font-size="14.5" font-weight="700" fill="#fff">Text or Voice</text>
+  <text x="44" y="166" class="c" font-size="10" fill="#bae6fd">readline • mic STT</text>
+  <text x="44" y="180" class="c" font-size="9.5" fill="#64748b">typo normalizer</text>
+
+  <!-- Node 2: Intent -->
+  <rect x="258" y="96" width="190" height="92" rx="12" fill="#102138" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="274" y="122" class="c" font-size="10" fill="#7dd3fc">CLASSIFY</text>
+  <text x="274" y="146" class="t" font-size="14" font-weight="700" fill="#fff">Intent Router</text>
+  <text x="274" y="166" class="c" font-size="10" fill="#bae6fd">detect_task_type()</text>
+  <text x="274" y="180" class="c" font-size="9.5" fill="#64748b">normal | agent | creator</text>
+
+  <!-- Branch A: Local Tools -->
+  <rect x="498" y="64" width="228" height="48" rx="10" fill="#0d2236" stroke="#38bdf8"/>
+  <text x="514" y="86" class="t" font-size="12.5" font-weight="700" fill="#e0f2fe">Local Shell &amp; Files</text>
+  <text x="514" y="102" class="c" font-size="10" fill="#7dd3fc">run / read / write / compile()</text>
+
+  <!-- Branch B: Live / Web -->
+  <rect x="498" y="120" width="228" height="48" rx="10" fill="#261f0a" stroke="#fbbf24"/>
+  <text x="514" y="142" class="t" font-size="12.5" font-weight="700" fill="#fef3c7">Live &amp; Web Search</text>
+  <text x="514" y="158" class="c" font-size="10" fill="#fde68a">RSS + DDGS + opt. NewsAPI</text>
+
+  <!-- Branch C: Media / Memory -->
+  <rect x="498" y="176" width="228" height="48" rx="10" fill="#102419" stroke="#4ade80"/>
+  <text x="514" y="198" class="t" font-size="12.5" font-weight="700" fill="#dcfce7">Memory &amp; Media</text>
+  <text x="514" y="214" class="c" font-size="10" fill="#86efac">7 JSON files • Spotify / YouTube</text>
+
+  <!-- Node 4: Ollama -->
+  <rect x="776" y="96" width="172" height="92" rx="12" fill="#1a1833" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="792" y="122" class="c" font-size="10" fill="#c4b5fd">SYNTHESIS</text>
+  <text x="792" y="146" class="t" font-size="14.5" font-weight="700" fill="#fff">Ollama LLM</text>
+  <text x="792" y="166" class="c" font-size="10" fill="#ddd6fe">llama3.1</text>
+  <text x="792" y="180" class="c" font-size="10" fill="#c4b5fd">qwen2.5-coder:7b</text>
+
+  <!-- Node 5: Output -->
+  <rect x="992" y="96" width="142" height="92" rx="12" fill="#062230" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="1008" y="122" class="c" font-size="10" fill="#67e8f9">OUTPUT</text>
+  <text x="1008" y="146" class="t" font-size="14" font-weight="700" fill="#fff">Rich + TTS</text>
+  <text x="1008" y="166" class="c" font-size="10" fill="#a5f3fc">edge-tts</text>
+  <text x="1008" y="180" class="c" font-size="9.5" fill="#67e8f9">Tkinter UI</text>
+
+  <text x="28" y="256" class="c" font-size="11" fill="#67e8f9">Every shell command supports 'e' to edit before running, pre-execution syntax validation, and a strict 1-retry limit.</text>
+</svg>
