@@ -127,7 +127,7 @@ PROJECT_JARVIS_/
 
 - **Run on modest hardware:** Swap `llama3.1` / `qwen2.5-coder:7b` for smaller Ollama tags (e.g., `llama3.2:3b` or `qwen2.5-coder:3b`) using `/model` right inside JARVIS.
 - **Modularize `jarvis_final.py`:** Splitting the 5,060-line script into `voice.py`, `memory.py`, `web.py`, `executor.py`, and `ui_wave.py` makes adding new tools or unit tests effortless.
-- **Add offline STT:** Swap `SpeechRecognition`'s online recognizer for `faster-whisper` or `vosk` for 100% air-gapped voice control.
+- **Add offline STT:** Swap `SpeechRecognition`'s online recognizer for `faster-whisper` or `vosk` for offline voice input.
 
 ---
 
