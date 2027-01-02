@@ -8,9 +8,9 @@
 
 [![Active Project](https://img.shields.io/badge/Active-jarvis__kernel%20v12.0-22d3ee?style=for-the-badge)](./jarvis_kernel/README.md)
 [![Planned Projects](https://img.shields.io/badge/Planned-3%20Modules-fbbf24?style=for-the-badge)](#-projects)
-[![License](https://img.shields.io/badge/License-MIT-4ade80?style=for-the-badge)](./LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-4ade80?style=for-the-badge)](./jarvis_kernel/LICENSE)
 
-[Projects](#-projects) • [Quick Start](#-quick-start-jarvis_kernel) • [Repository Structure](#-repository-structure) • [License](./LICENSE)
+[Projects](#-projects) • [Quick Start](#-quick-start-jarvis_kernel) • [Repository Structure](#-repository-structure) • [License](./jarvis_kernel/LICENSE)
 
 </div>
 
@@ -53,7 +53,6 @@ For full system packages (`mpg123`, `portaudio19-dev`, `yt-dlp`), Ollama model s
 ```text
 PROJECT_JARVIS_/
 ├── README.md                          ← Project index (you are here)
-├── LICENSE                            ← MIT License
 ├── assets/                            ← Shared animated SVG banners & diagrams ([README](./assets/README.md))
 │   ├── jarvis_hero.svg
 │   ├── jarvis_pipeline.svg
@@ -61,6 +60,7 @@ PROJECT_JARVIS_/
 │   └── jarvis_memory_safety.svg
 └── jarvis_kernel/                     ← Active project: terminal & voice AI assistant
     ├── README.md                      ← Setup, run steps, commands & architecture
+    ├── LICENSE                        ← MIT License
     ├── requirements.txt               ← Python dependencies for jarvis_kernel
     ├── jarvis_final.py                ← Latest assistant release (v12.0, 5,060 lines)
     ├── archive/                       ← Historical builds: jarvis_ver_1.py .. jarvis_ver_5.py
@@ -74,11 +74,11 @@ PROJECT_JARVIS_/
 
 ---
 
-## 📜 Branch Note
+## 📜 History Note
 
-- **`main`** — Default repository branch.
-- **`JARVIS`** — Preserved historical branch from before reorganisation (kept untouched; its full commit history was imported into `jarvis_kernel/` via `git subtree add`).
+- All active work is consolidated on **`main`**.
+- The full commit history of the former `JARVIS` branch is preserved in `git log` (imported into `jarvis_kernel/` via `git subtree add`).
 
 ---
 
-Released under the [MIT License](./LICENSE).
+Released under the [MIT License](./jarvis_kernel/LICENSE).

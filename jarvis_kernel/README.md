@@ -165,4 +165,4 @@ See [`archive/README.md`](./archive/README.md) for a side-by-side comparison of 
 
 ---
 
-Released under the [MIT License](../LICENSE).
+Released under the [MIT License](./LICENSE).
